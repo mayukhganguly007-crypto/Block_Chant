@@ -1,0 +1,5 @@
+{
+  "name": "Block_Chant!",
+  "description": "A demo blockchain simulation featuring mining, zero-value currency alteration, and real-time monitoring.",
+  "requestFramePermissions": []
+}
